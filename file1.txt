@@ -1,3 +1,6 @@
 Hi, This is my first commit
 I'm going to code every day from now.
 This is my second branch called feature1, In here I will add features.
+
+
+My Name is shaik shameer, I like coding so, Coding will blend human creativity with powerful artificial intelligence-driven assistance.
